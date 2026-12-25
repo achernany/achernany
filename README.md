@@ -7,6 +7,6 @@ Service, product and agentic design system designer. I start before the interfac
 - Design systems as shared context: the same contract is read by the designer, the developer and the AI agent.
 - Design to code: tokens, components and review in production.
 
-**What I am building:** [Devmentech](https://www.hernanyacosta.com), my studio for products that do not exist yet.
+**What I am building:** Devmentech, the studio I cofounded for products that do not exist yet.
 
 [Portfolio](https://www.hernanyacosta.com) · [LinkedIn](https://www.linkedin.com/in/hernanyacosta)
